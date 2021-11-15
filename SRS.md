@@ -1,6 +1,6 @@
-# Software Requirements Specification
-#For
-#Hospital Management
+# Software Requirements Specification For Hospital Management     
+ 
+
 ## Prepared by
 Md. Ashraful Alam - 172 1724 042   
 K. M. Fazla Rabby - 182 1311 042   
