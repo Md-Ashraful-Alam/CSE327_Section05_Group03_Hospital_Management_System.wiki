@@ -1,4 +1,6 @@
-# Software Requirements Specification For Hospital Management     
+# Software Requirements Specification
+# For  
+# Hospital Management System      
  
 
 ## Prepared by
