@@ -1,1 +1,0 @@
-[SRS PDF](https://github.com/Md-Ashraful-Alam/CSE327_Section05_Group03_Hospital_Management_System/blob/main/Software%20Requirements%20Specification.pdf)
