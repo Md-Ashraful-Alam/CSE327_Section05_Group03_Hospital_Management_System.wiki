@@ -1,4 +1,4 @@
-## Date/Location: 15-Nov-2021, Google Meet
+## Date/Location: 10-Nov-2021, Google Meet
 
 ## Information Updates/Reminders
 =============================
