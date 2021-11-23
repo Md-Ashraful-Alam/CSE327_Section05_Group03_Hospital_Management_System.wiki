@@ -1,5 +1,5 @@
 # Software Requirements Specification
-# For  
+# For
 # Hospital Management System      
  
 
@@ -107,75 +107,130 @@ The project completion time should be eight weeks.
 
 # Chapter 3  
 
-## Requirements   
+##  Requirements   
 
-## 3.1 Functional Requirements  
+## 3.1 Functional Requirements 
 
-In our project, our main target is assuring patients of all health care facilities without any hassle. For example, taking appointments, searching nearest hospital, booking ambulance, online doctor's consultancy, doctor's review in different healthcare sectors, and finding the doctor which is best for their particular disease. After considering all things, a user can choose which hospital is best for them.  
+###  1. As a user
 
-### User Information  
-
-In this sector, the user will provide personal information such as patient name, age, NID number/Passport number/Birth Certificate number, contact number, email id, and house address. After doing it, user can fix their date for taking appointments. Here, the appointment confirmation message will be provided via email or SMS.  
-
-### Donation or searching of an organ  
-
-In this case, a patient as a user can give or accept organs according to their needs. For thinking about safety and security hospital will arrange some procedures which are given below-   
-•	The user has to choose between donating or requesting options.   
-•	The user has put their name, age, blood group, NID number/Passport number/Birth Certificate number, contact number, email id, and location to request or donate plasma.   
-•	Users can view the organ request list if they want to donate.   
-•	Users can search for organs by blood group to check it's available or not.   
-
-### Hospital bed/ICU reservation: 
-
-Since an emergency patient has always needed to reserve a hospital bed or ICU. That is why a user will get all access for admitting an emergency patient. Here, the user has to follow some procedures, which are-  
-•	The user has put their name, age, blood group, NID number/Passport number/Birth Certificate number, contact number, email id to book ICU or hospital bed.   
-•	User can view the list of hospitals which has an available bed for their particular disease.   
-
-### Online doctor's consultancy-  
-
-The user must be able to consult a doctor in case of an emergency to get proper guidance. Here, a user has to follow some steps  
-•	The user has to put their name, age, email ID, and emergency type to request an appointment.  
-•	Users will get an online meeting link if their request is accepted.  
-•	User can share their medical history in a message.  
-•	Users have to wait if all doctors are busy.  
-
-### Emergency service  
-
-In some emergency cases, patient services are needed, such as ambulance services or oxygen delivery at home to get immediate transportation service to a hospital or get oxygen service at home. Here, users have to fill-up some details which are-  
-•	The user has to put their name, age, blood group, NID number/Passport number/Birth Certificate number, contact number, and house address to request an ambulance or oxygen service.   
-•	Users have to select which service they need (ambulance/oxygen).  
-•	Users will be able to see if an ambulance or oxygen service is available or not.   
-•	Users can view ambulance or oxygen service details.   
-•	Users can call to reserve an ambulance service or oxygen service.   
-
-### Medicine  
-
-After finishing all required tests, if the doctor prescribes some medicine, the user can easily buy different types of medication. By using online processes, a user can view many things, which are given below-  
-•	Users have to put the generic medicine name to search for similar medicine brands.  
-•	Users can also search by medicine name.  
-•	Users can view the medical indication.  
-•	Users can view the medicine price.  
-•	Doctors can send prescriptions via email or SMS.  
+I can take appointments, search nearest hospital, book ambulance, apply online doctor's consultancy, view doctor's review in different healthcare sectors, and find the doctor according to our disease.
  
-### Hospital Authority  
 
-The hospital staff must provide ICU, hospital bed, plasma so that patients can get admitted to the hospital and get plasma for treatment. Here, the features will-  
-•	Hospital authority will update their available bed and ICU list.  
-•	Hospital authority will update their available plasma donor list.  
+### Confirmation:
 
-### Service Provider  
+* User has to provide personal formation such as patient name, age, NID number/Passport number/Birth Certificate number, contact number, email id, and house address.
 
-If I talk about emergency transportation as a service provider, I want to provide ambulance and oxygen service to patients to help people according to their needs. Here, a patient can quickly get all facilities by following online procedures-   
-•	The service provider can view the request list with the client's ambulance or oxygen service needs.   
-•	The service provider can accept their ambulance or oxygen service request.   
-•	The service provider can contact their client.   
+* User have put date and time to fix an appointment.
 
-### People Reaction  
+* User appointment confirmation will be provided via email or SMS.  
 
-In this segment, a user can comment or react to our hospital facilities. The main goal is to improve and better the hospital facilities. Since it is an online process, so users have to follow some steps, which are explained below-  
-•	Users have two options: they can share the story about hospital treatment or read others' stories.  
-•	Users have to put their comments in the blank box.  
-•	Anyone can comment on their story.  
+### 2. As a user
+
+I want to donate or request, for organ
+so that, I can donate or get organ in case of emergency.
+
+### Confirmation:
+ 
+* The user has to choose between donating or requesting options.   
+* The user has put their name, age, blood group, NID number/Passport number/Birth Certificate number, contact number, email id, and location to request 
+  or donate organ.   
+* Users can view the organ request list if they want to donate.   
+* Users can search for organs by blood group to check it's available or not.   
+
+### 3. As a user
+
+I want to reserve ICU or hospital bed
+so that, I can get immediate medical attention in case of emergency.
+
+### Confirmation
+
+* User has put his/her name, age, blood group, NID number/Passport number/Birth Certificate number, contact number, email id to book ICU or hospital bed.
+* User can get direction to the hospital.
+* User will get a pop up for ambulance service.
+
+### 4. As a user
+
+I want to be able to consult a doctor in case of an emergency
+so that, I can get proper guidance.
+
+### Confirmation: 
+
+* Users has to put their name, age, email ID, and emergency type to request an appointment.  
+* Users will get an online meeting link if their request is accepted.  
+* User can share their medical history in a message.  
+* Users have to wait if all doctors are busy.  
+
+
+### 5. As a user
+
+I want to get emergency services such as ambulance services or oxygen delivery at home
+so that, I can get immediate transportation service to hospital or get oxygen service in home.
+
+### Confirmation:
+
+* Users has to put their name, age, blood group, NID number/Passport number/Birth Certificate number, contact number, and house address to request an 
+  ambulance or oxygen service. 
+* Users have to select which service they need (ambulance/oxygen).  
+* Users will be able to see if an ambulance or oxygen service is available or not.   
+* Users can view ambulance or oxygen service details.   
+* Users can call to reserve an ambulance service or oxygen service.   
+
+### 6. As a user
+
+I want to search medicine. If it is not found
+so that, I can get alternative medicine if prescribed one is not found.
+
+
+### Confirmation
+
+* Users have to put the generic medicine name to search for similar medicine brands.  
+* Users can also search by medicine name.  
+* Users can view the medical indication.  
+* Users can view the medicine price.  
+* Doctors can send prescriptions via email or SMS.  
+
+### 7. As a doctor
+
+I want to consult with my patients and prescribe them medicine if needed
+so that, patients can get necessary treatments.
+
+### Confirmation
+
+* Doctors can view request list with type of emergency to choose which patient to consult first.
+* Doctors can confirm any request considering the type of emergency.
+* Doctors can send prescription as message.
+
+### 8. As a Hospital stuff
+
+I want to provide ICU, hospital bed, organ 
+so that, patients can get admit into hospital and also get organ for their treatment.
+ 
+### Confirmation:
+ 
+* Hospital authority will update their available bed and ICU list.  
+
+* Hospital authority will update their available plasma donor list.  
+
+### 9. As a Service Provider  
+
+I want to provide ambulance and oxygen service to patients
+so that, I can help people in need.
+
+### Confirmation 
+  
+* The service provider can view the request list with the client's ambulance or oxygen service needs.   
+* The service provider can accept their ambulance or oxygen service request.   
+* The service provider can contact their client.  
+ 
+### 10. As a user
+
+I can comment or react to the hospital facilities.
+
+### Confirmation 
+
+* Users have two options: they can share the story about hospital treatment or read others' stories.  
+* Users have to put their comments in the blank box.  
+* Anyone can comment on their story.  
 
 ## 3.2 Non-Functional Requirements: 
 
