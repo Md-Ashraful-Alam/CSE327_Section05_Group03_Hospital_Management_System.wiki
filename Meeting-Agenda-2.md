@@ -1,6 +1,6 @@
 # Meeting Agenda
 
-Date/Location: 21-Nov-2021, Google Meet
+Date/Location: 15-Nov-2021, Google Meet
 
 # Information Updates/Reminders:
 
