@@ -1,7 +1,7 @@
 
 ## Date/Location: 15-November-2021, Google Meet
 
-Attends: Md. Ashraful Alam (MA), Nujhat Nower (NN), Maria Amreen (MA), Nadia Sultana Sinthiya Afrin (NSSA), K. M. FAZLA RABBY (KMFR)
+Attends: Md. Ashraful Alam (MA), Nujhat Nower (NN), Maria Amreen (MN), Nadia Sultana Sinthiya Afrin (NSSA), K. M. FAZLA RABBY (KMFR)
 
 Start Time: 8.30pm
 
