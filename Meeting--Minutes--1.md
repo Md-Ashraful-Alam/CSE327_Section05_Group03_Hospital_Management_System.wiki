@@ -21,5 +21,5 @@ End Time: 9.20pm
 
 | Action  | Allocated Team Members | Deadline |
 | ------------- | ------------- |------------- |
-| Research Coding Standards | MN, NN, NSSA  | 18/11/2021 |
-| Documentation Tool  | MA, KMFR  | 18/11/2021 |
+| Research Coding Standards | KMFR, NN, MN  | 18/11/2021 |
+| Documentation Tool  | MA, KMFR, NSSA  | 18/11/2021 |
