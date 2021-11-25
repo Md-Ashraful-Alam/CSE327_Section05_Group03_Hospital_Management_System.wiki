@@ -118,15 +118,17 @@ I can take appointments, search nearest hospital, book ambulance, apply online d
 
 ### Confirmation:
 
-* User has to provide personal formation such as patient name, age, NID number/Passport number/Birth Certificate number, contact number, email id, and house address.
+* User has to provide personal formation such as patient name, age, NID number/Passport number/Birth Certificate number, contact number, email id, and 
+  house address.
 
 * User have put date and time to fix an appointment.
 
 * User appointment confirmation will be provided via email or SMS.  
 
+
 ### 2. As a user
 
-I want to donate or request, for organ
+I want to donate or request, for organ and blood
 so that, I can donate or get organ in case of emergency.
 
 ### Confirmation:
@@ -142,7 +144,7 @@ so that, I can donate or get organ in case of emergency.
 I want to reserve ICU or hospital bed
 so that, I can get immediate medical attention in case of emergency.
 
-### Confirmation
+### Confirmation:
 
 * User has put his/her name, age, blood group, NID number/Passport number/Birth Certificate number, contact number, email id to book ICU or hospital bed.
 * User can get direction to the hospital.
@@ -163,25 +165,35 @@ so that, I can get proper guidance.
 
 ### 5. As a user
 
-I want to get emergency services such as ambulance services or oxygen delivery at home
-so that, I can get immediate transportation service to hospital or get oxygen service in home.
+I want to make an appointment so that, I can get a specific idea of when I can visit the hospital.
 
 ### Confirmation:
 
-* Users has to put their name, age, blood group, NID number/Passport number/Birth Certificate number, contact number, and house address to request an 
-  ambulance or oxygen service. 
-* Users have to select which service they need (ambulance/oxygen).  
-* Users will be able to see if an ambulance or oxygen service is available or not.   
-* Users can view ambulance or oxygen service details.   
-* Users can call to reserve an ambulance service or oxygen service.   
+* User can choose his/her comfortable hospital.
+* User can also view the available doctors on Scheduling time.
+* User is able to choose his/her chosen doctors.
+* User can choose his preferable time from the scheduling time.
 
-### 6. As a user
+
+### 6. As a patient
+
+I want to make an appointment. AS a result, I can get a specific idea of when I can visit the hospital.
+
+### Confirmation:
+
+* User can also view the available doctors on Scheduling time.
+* User is able to choose his/her chosen doctors.
+* User can choose his preferable time from the scheduling time.
+
+
+
+### 7. As a user 
 
 I want to search medicine. If it is not found
 so that, I can get alternative medicine if prescribed one is not found.
 
 
-### Confirmation
+### Confirmation:
 
 * Users have to put the generic medicine name to search for similar medicine brands.  
 * Users can also search by medicine name.  
@@ -189,44 +201,33 @@ so that, I can get alternative medicine if prescribed one is not found.
 * Users can view the medicine price.  
 * Doctors can send prescriptions via email or SMS.  
 
-### 7. As a doctor
+### 8. As a doctor
 
 I want to consult with my patients and prescribe them medicine if needed
 so that, patients can get necessary treatments.
 
-### Confirmation
+### Confirmation:
 
 * Doctors can view request list with type of emergency to choose which patient to consult first.
 * Doctors can confirm any request considering the type of emergency.
-* Doctors can send prescription as message.
+* Doctors can send prescription as message. 
 
-### 8. As a Hospital stuff
+### 9. As a user (patient)
 
-I want to provide ICU, hospital bed, organ 
-so that, patients can get admit into hospital and also get organ for their treatment.
- 
+I want to see my all types of Bill in Hospital
+
 ### Confirmation:
- 
-* Hospital authority will update their available bed and ICU list.  
 
-* Hospital authority will update their available plasma donor list.  
+* Patient can view the bill of test.
+* Patient can view the bill of medicine.
+* patient can view the bed charge for different types of bed.
 
-### 9. As a Service Provider  
-
-I want to provide ambulance and oxygen service to patients
-so that, I can help people in need.
-
-### Confirmation 
-  
-* The service provider can view the request list with the client's ambulance or oxygen service needs.   
-* The service provider can accept their ambulance or oxygen service request.   
-* The service provider can contact their client.  
  
 ### 10. As a user
 
 I can comment or react to the hospital facilities.
 
-### Confirmation 
+### Confirmation:
 
 * Users have two options: they can share the story about hospital treatment or read others' stories.  
 * Users have to put their comments in the blank box.  
