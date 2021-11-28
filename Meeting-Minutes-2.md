@@ -26,17 +26,16 @@ End Time: 11.20pm
 | Database Schema  | KMFR, MA, NN  | 29/11/2021 |
 | Class Diagram  | KMFR, MA, NSSA  | 29/11/2021 |
 | Create a Draft UI Design for "User Table" Use Case  | Content Cell  | 29/11/2021 |
-| Create a Draft UI Design for "Blood Donate Table" Use Case  | NN  | 29/11/2021 |
-| Create a Draft UI Design for "Organ Donate Table" Use Case  | MN | 29/11/2021 |
+| Create a Draft UI Design for "Blood Donate Table" Use Case  | MA  | 29/11/2021 |
+| Create a Draft UI Design for "Organ Donate Table" Use Case  | MA | 29/11/2021 |
 | Create a Draft UI Design for "Medicine Table" Use Case  | NSSA  | 29/11/2021 |
-| Create a Draft UI Design for "Doctor Table" Use Case  | MN  | 29/11/2021 |
-| Create a Draft UI Design for "Bed Table" Use Case  | NN | 29/11/2021 |
-| Create a Draft UI Design for "Nurse Table" Use Case  | NSSA  | 29/11/2021 |
+| Create a Draft UI Design for "Doctor Table" Use Case  | NSSA  | 29/11/2021 |
+| Create a Draft UI Design for "Bed Table" Use Case  | KMFR | 29/11/2021 |
+| Create a Draft UI Design for "Nurse Table" Use Case  | KMFR  | 29/11/2021 |
 | Create a Draft UI Design for "Test Table" Use Case  | KMFR  | 29/11/2021 |
 | Create a Draft UI Design for "Patient Table" Use Case  | KMFR | 29/11/2021 |
-| Create a Draft UI Design for "Appointment Table" Use Case  | MA  | 29/11/2021 |
-| Create a Draft UI Design for "Bill Table" Use Case  | MA  | 29/11/2021 |
-| Create a Draft UI Design for "Story Table" Use Case  | KMFR | 29/11/2021 |
+| Create a Draft UI Design for "Appointment Table" Use Case  | NN  | 29/11/2021 |
+| Create a Draft UI Design for "Story Table" Use Case  | MN | 29/11/2021 |
 
 
 
