@@ -1,11 +1,12 @@
 # Use Case Details
 
 ## User portal
+
 ### Actor: Patient & Doctor
 
 ### Scenario:
 
-* user must be logged in.
+* user must be logged in as a patient or doctor.
 * Patients and Doctors can track their meetings, appointments.
 
 ### Exception:
@@ -14,34 +15,16 @@
 
 ###  Precondition:
 
-* Successful: Patient and Doctor can check the feature of hospital.
+* Successful: Patient and Doctor can check the features of hospital.
 * Unsuccessful: Redirect to the home page.
 * Exception: Redirect to the home page.
 
 
-## Patient Story Portal
 
-### Primary Actor: Doctor
 
-### Secondary Actor: Patient
-
-### Scenario:
-
-* Patient must be logged in in order to post new articles.
-* Patient can post articles about recent situations, breakthroughs in medical fields, etc.
-* Any type of user can read the articles.
-
-### Exception:
-
-* Too many articles with images can slow down the loading time.
-
-Precondition:
-
-* Successful: Users can read articles posted by doctors.
-* Unsuccessful: Redirect to the 404 error page.
-* Exception: Redirect to the home page.
 
 ##  E-prescription
+
 ### Primary Actor: Doctor
 
 ### Secondary Actor: Patient
@@ -65,6 +48,7 @@ Precondition:
 * Unsuccessful: Redirect to the 404 error page.
 * Exception: Redirect to the home page.
 
+
 ## Video Conference over Google Meet
 
 ### Primary Actor: Doctor
@@ -76,7 +60,7 @@ Precondition:
 * Doctors must be logged in.
 * Patients must be logged in.
 * Doctors can attach a Google Meet link while accepting an appointment.
-*Patients can log in to the link and consult with a doctor.
+* Patients can log in to the link and consult with a doctor.
 
 ### Exception:
 
@@ -90,6 +74,7 @@ Precondition:
 
 
 ## Online Appointment
+
 ### Actor: Patient
 
 ### Scenario:
@@ -106,30 +91,33 @@ Precondition:
 * Unsuccessful: Request creation will fail and redirect to the 404 error page.
 * Exception: Redirect to the home page.
 
+
 ## Blood Donation Service
-Actor: User (Patient & Doctor)
+
+### Actor: Patient
 
 ### Scenario:
 
-* Any type of user can see the donor list.
+* Any type of patient can see the donor list.
 
-* Only logged-in users can request for donation service.
+* Only logged-in patient as a user can request for donation service.
 Exception:
 
 * If too many requests are made then there might not be enough donors to donate blood.
 
 ### Precondition:
 
-* Successful: Users can create or read blogs.
+* Successful: Patients can create or read blogs.
 * Unsuccessful: Redirect to the 404 error page.
 * Exception: Redirect to the home page.
 
 ## Organ Donation
-### Actor: User (Patient & Doctor)
+
+### Actor: Patient
 
 ### Scenario:
 
-* Any type of user can see the donor list.
+* Any type of Patient can see the donor list.
 * Only logged-in users can request for donation service.
 
 ### Exception:
@@ -138,7 +126,46 @@ Exception:
 
 ### Precondition:
 
-* Successful: Users can create or provide service.
+* Successful: Patient can create or provide service.
 * Unsuccessful: Redirect to the 404 error page.
 * Exception: Redirect to the home page.
 
+## Bed Service
+
+### Actor Patient
+
+### Scenario:
+
+* Any type of Patient apply for bed according to their needs.
+* Only logged-in patient can request for bed.
+
+### Exception:
+
+* Handling too many users requests at the same time can slow down the server.
+
+### Precondition:
+
+* Successful: Patient can view the bed with bed charge.
+* Unsuccessful: Redirect to the 404 error page.
+* Exception: Redirect to the home page.
+
+## Patient Story Portal
+
+### Primary Actor: Patient
+
+
+### Scenario:
+
+* Patient must be logged in in order to post new Stories.
+* Patient can post stories about recent situations, breakthroughs in medical fields, etc.
+* Any type of user can read the articles.
+
+### Exception:
+
+* Too many stories with images can slow down the loading time.
+
+Precondition:
+
+* Successful: Users can add story.
+* Unsuccessful: Redirect to the 404 error page.
+* Exception: Redirect to the home page.
