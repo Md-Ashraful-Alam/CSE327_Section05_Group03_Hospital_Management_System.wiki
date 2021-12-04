@@ -13,7 +13,7 @@
 
 * Too many requests might slow down our server.
 
-###  Precondition:
+###  Post-condition:
 
 * Successful: Patient and Doctor can check the features of hospital.
 * Unsuccessful: Redirect to the home page.
@@ -41,7 +41,7 @@
 * Pdf converter tool might fail to export a prescription as pdf.
 * Too many requests at a time might slow down our server.
 
-### Precondition:
+### Post-condition:
 
 * Successful: Doctors can prescribe medicine, and patients can check the prescription. The system will generate a downloadable version of the 
   prescription.
@@ -66,7 +66,7 @@
 
 * Any problem occurring in Google Meet will hamper the video conference.
 
-### Precondition:
+### Post-condition:
 
 * Successful: Interaction between doctor and patient.
 * Unsuccessful: Redirect to the 404 error page.
@@ -85,7 +85,8 @@
 ### Exception:
 
 * Too much request for a specific doctor might affect the appointment schedule.
-  Precondition:
+  
+### Post-Condition:
 
 * Successful: Patients can successfully request appointments.
 * Unsuccessful: Request creation will fail and redirect to the 404 error page.
@@ -105,7 +106,7 @@ Exception:
 
 * If too many requests are made then there might not be enough donors to donate blood.
 
-### Precondition:
+### Post-Condition:
 
 * Successful: Patients can create or read blogs.
 * Unsuccessful: Redirect to the 404 error page.
@@ -124,7 +125,7 @@ Exception:
 
 * Handling too many users requests at the same time can slow down the server.
 
-### Precondition:
+### Post-Condition:
 
 * Successful: Patient can create or provide service.
 * Unsuccessful: Redirect to the 404 error page.
@@ -143,11 +144,33 @@ Exception:
 
 * Handling too many users requests at the same time can slow down the server.
 
-### Precondition:
+### Post-Condition:
 
 * Successful: Patient can view the bed with bed charge.
 * Unsuccessful: Redirect to the 404 error page.
 * Exception: Redirect to the home page.
+
+## Order Medicine 
+
+### Actor: Patient
+
+### Scenario: 
+* User must be logged in to the system.
+* Patient can check available medicine in the store online.
+* Patient can order desired medicine.
+
+### Exception: 
+* The desired medicines can be out of stock.
+* Too many requests at a time could slow down the server. 
+
+### Precondition: 
+* Patient must have a valid prescription prescribed by a doctor. 
+
+### Post-Condition:
+* Successful: Show successful message and send the receipt via email.
+* Unsuccessful: Redirect to homepage showing an error message.
+* Exception: Redirect to the homepage.
+
 
 ## Patient Story Portal
 
@@ -164,7 +187,7 @@ Exception:
 
 * Too many stories with images can slow down the loading time.
 
-Precondition:
+### Post-Condition:
 
 * Successful: Users can add story.
 * Unsuccessful: Redirect to the 404 error page.
