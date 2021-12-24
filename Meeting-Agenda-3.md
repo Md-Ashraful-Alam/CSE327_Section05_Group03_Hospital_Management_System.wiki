@@ -1,4 +1,4 @@
-# Meeting Agenda 3
+# Meeting Agenda
 Date/Location: 24-DEC-2021, Google Meet
 
 # Information Updates/Reminders
