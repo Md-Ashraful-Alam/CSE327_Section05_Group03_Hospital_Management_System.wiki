@@ -34,7 +34,7 @@ Template handles all the HTML, CSS pages and displays the actual content of the 
 
 Django uses Django Template Language (DML), by which one Template can be used by multiple views to represent different kinds of data.
 
-## Control Flow of Django MVT
+# Control Flow of Django MVT
 
 
 The user asks for a URL request to fetch a resource to Django through Template.
@@ -49,8 +49,7 @@ A tutorial has been given below.
 
 [MVT TUTORIAL](https://www.youtube.com/watch?v=eBBmnbYontM&t=679s)
 
-
-## MVT Pattern implementation in our project:
+# MVT Pattern implementation in our project:
 
 We also have followed this MVT pattern architecture for the following tables.
 
