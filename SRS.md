@@ -88,7 +88,7 @@ Manually, to find about the patient's history, the user has to go through variou
 
 •	Operating System: Windows/ Linux/ Mac   
 •	Distributed Database: MySQL   
-•	Front-End: HTML, CSS.   
+•	Front-End: HTML, CSS, JavaScript.   
 •	Back-End: Python   
 •	Framework: Django   
 
